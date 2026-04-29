@@ -1,0 +1,4 @@
+fileConfig:
+  endpoints:
+    default:
+      fileLimit: 50
